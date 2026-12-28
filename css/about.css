@@ -1,0 +1,64 @@
+/* ========================================
+   VOLT FITNESS CLUB
+   ABOUT — SOBRE NÓS
+======================================== */
+
+.about {
+  background-color: var(--color-graphite);
+}
+
+.about-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+
+  gap: 64px;
+}
+
+/* IMAGEM */
+
+.about-image {
+  width: 100%;
+  height: 420px;
+
+  overflow: hidden;
+  border-radius: var(--radius-card);
+  background-color: var(--color-black);
+}
+
+.about-image img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+}
+
+/* CONTEÚDO */
+
+.about-content {
+  max-width: 540px;
+}
+
+.about-content h2 {
+  margin-bottom: 24px;
+
+  color: var(--color-white);
+  font-size: clamp(40px, 5vw, 58px);
+}
+
+.about-content h2 span {
+  color: var(--color-green);
+}
+
+.about-content p {
+  margin-bottom: 16px;
+
+  color: var(--color-gray);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.about-content p:last-child {
+  margin-bottom: 0;
+}

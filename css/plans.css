@@ -1,0 +1,164 @@
+/* ========================================
+   VOLT FITNESS CLUB
+   PLANS — PLANOS
+======================================== */
+
+.plans {
+  background-color: var(--color-black);
+}
+
+/* CABEÇALHO DA SEÇÃO */
+
+.plans-container {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.plans-header {
+  max-width: 650px;
+}
+
+.plans-header h2 {
+  margin-bottom: 16px;
+
+  color: var(--color-white);
+  font-size: clamp(40px, 5vw, 58px);
+}
+
+.plans-header h2 span {
+  color: var(--color-green);
+}
+
+.plans-header p {
+  color: var(--color-gray);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* GRADE DOS PLANOS */
+
+.plans-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 24px;
+}
+
+/* CARD DO PLANO */
+
+.plan-card {
+  display: flex;
+  flex-direction: column;
+
+  padding: 32px 28px;
+
+  background-color: var(--color-graphite);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+
+  transition: var(--transition-default);
+}
+
+.plan-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--color-green);
+}
+
+/* PLANO EM DESTAQUE */
+
+.plan-card-featured {
+  position: relative;
+
+  background-color: var(--color-green);
+  border-color: var(--color-green);
+  color: var(--color-black);
+}
+
+/* ETIQUETA */
+
+.plan-badge {
+  align-self: flex-start;
+
+  margin-bottom: 20px;
+  padding: 7px 12px;
+
+  background-color: var(--color-black);
+  border-radius: 4px;
+
+  color: var(--color-green);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+/* TÍTULO */
+
+.plan-card h3 {
+  margin-bottom: 16px;
+
+  color: var(--color-white);
+  font-size: 32px;
+}
+
+.plan-card-featured h3 {
+  color: var(--color-black);
+}
+
+/* PREÇO */
+
+.plan-price {
+  margin-bottom: 24px;
+
+  color: var(--color-green);
+  font-family: var(--font-heading);
+  font-size: 46px;
+  line-height: 1;
+}
+
+.plan-price span {
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.plan-card-featured .plan-price {
+  color: var(--color-black);
+}
+
+/* BENEFÍCIOS */
+
+.plan-features {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  margin-bottom: 32px;
+}
+
+.plan-features li {
+  color: var(--color-gray);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.plan-card-featured .plan-features li {
+  color: var(--color-black);
+}
+
+/* BOTÃO */
+
+.plan-card .btn {
+  width: 100%;
+  margin-top: auto;
+}
+
+.plan-card-featured .btn-primary {
+  background-color: var(--color-black);
+  color: var(--color-green);
+}
+
+.plan-card-featured .btn-primary:hover {
+  background-color: var(--color-white);
+  color: var(--color-black);
+}

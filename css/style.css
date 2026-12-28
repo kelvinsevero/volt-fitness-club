@@ -1,0 +1,27 @@
+/* ========================================
+   VOLT FITNESS CLUB
+   ARQUIVO PRINCIPAL DE ESTILIZAÇÃO
+======================================== */
+
+/* 1. Variáveis e identidade visual */
+@import url("./variables.css");
+
+/* 2. Reset dos navegadores */
+@import url("./reset.css");
+
+/* 3. Estilos globais */
+@import url("./global.css");
+
+/* 4. Componentes e seções */
+@import url("./header.css");
+@import url("./hero.css");
+@import url("./about.css");
+@import url("./services.css");
+@import url("./structure.css");
+@import url("./plans.css");
+@import url("./faq.css");
+@import url("./footer.css");
+@import url("./modal.css");
+
+/* 5. Responsividade */
+@import url("./responsive.css");

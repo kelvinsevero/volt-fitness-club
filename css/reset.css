@@ -1,0 +1,60 @@
+/* ========================================
+   VOLT FITNESS CLUB
+   RESET CSS
+======================================== */
+
+/* Remove os estilos padrão dos elementos */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Rolagem suave */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Largura mínima da página */
+
+body {
+  min-width: 320px;
+}
+
+/* Padronização dos campos e botões */
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+/* Cursor dos botões */
+
+button {
+  cursor: pointer;
+}
+
+/* Links */
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Listas */
+
+ul,
+ol {
+  list-style: none;
+}
+
+/* Imagens */
+
+img {
+  display: block;
+  max-width: 100%;
+}

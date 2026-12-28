@@ -1,0 +1,35 @@
+/* ========================================
+   VOLT FITNESS CLUB
+   VARIÁVEIS GLOBAIS
+======================================== */
+
+:root {
+  /* Cores principais */
+  --color-black: #101214;
+  --color-graphite: #202629;
+  --color-green: #b6ff32;
+  --color-white: #f4f5f2;
+
+  /* Cores complementares */
+  --color-gray: #a0a5a3;
+  --color-border: rgba(244, 245, 242, 0.12);
+
+  /* Mensagem de erro */
+  --color-error: #e91313;
+
+  /* Tipografia */
+  --font-heading: "Bebas Neue", sans-serif;
+  --font-body: "Inter", sans-serif;
+
+  /* Espaçamentos */
+  --section-spacing: 80px;
+  --container-width: 1200px;
+
+  /* Bordas */
+  --radius-card: 12px;
+  --radius-button: 6px;
+  --radius-input: 8px;
+
+  /* Transições */
+  --transition-default: 0.3s ease;
+}

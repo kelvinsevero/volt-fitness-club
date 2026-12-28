@@ -1,0 +1,154 @@
+/* ========================================
+   VOLT FITNESS CLUB
+   ESTILOS GLOBAIS
+======================================== */
+
+/* Configurações gerais da página */
+
+body {
+  background-color: var(--color-black);
+  color: var(--color-white);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* Títulos */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: 1px;
+}
+
+/* Parágrafos */
+
+p {
+  color: var(--color-gray);
+}
+
+/* Container principal */
+
+.container {
+  width: min(100% - 48px, var(--container-width));
+  margin-inline: auto;
+}
+
+/* Espaçamento padrão das seções */
+
+section {
+  padding-block: var(--section-spacing);
+}
+
+/* Seleção de texto */
+
+::selection {
+  background-color: var(--color-green);
+  color: var(--color-black);
+}
+
+/* Foco visível para navegação por teclado */
+
+:focus-visible {
+  outline: 2px solid var(--color-green);
+  outline-offset: 4px;
+}
+
+/* ========================================
+   BOTÕES GLOBAIS
+======================================== */
+
+/* Estrutura básica dos botões */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 48px;
+  padding: 12px 24px;
+
+  border: 1px solid transparent;
+  border-radius: var(--radius-button);
+
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: 0.5px;
+
+  transition: var(--transition-default);
+}
+
+/* Botão principal */
+
+.btn-primary {
+  background-color: var(--color-green);
+  color: var(--color-black);
+}
+
+.btn-primary:hover {
+  background-color: var(--color-white);
+  color: var(--color-black);
+}
+
+/* Botão secundário */
+
+.btn-secondary {
+  background-color: transparent;
+  border-color: var(--color-green);
+  color: var(--color-green);
+}
+
+.btn-secondary:hover {
+  background-color: var(--color-green);
+  color: var(--color-black);
+}
+
+/* Estado de interação */
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+/* ========================================
+   CABEÇALHOS COMPARTILHADOS DAS SEÇÕES
+======================================== */
+
+.section-header {
+  max-width: 650px;
+}
+
+.section-header .section-tagline {
+  display: inline-block;
+  margin-bottom: 16px;
+
+  color: var(--color-green);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.section-header h2 {
+  margin-bottom: 16px;
+
+  color: var(--color-white);
+  font-size: clamp(40px, 5vw, 58px);
+}
+
+.section-header h2 span {
+  color: var(--color-green);
+}
+
+.section-header p {
+  color: var(--color-gray);
+  font-size: 15px;
+  line-height: 1.8;
+}
